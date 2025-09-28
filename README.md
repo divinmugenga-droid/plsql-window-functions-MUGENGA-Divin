@@ -170,3 +170,11 @@ Setting up the tables and inserting sample data gave me a realistic foundation t
 Doing this project felt more than “just writing SQL.” It pushed me to think like an analyst: what questions to ask, how to model data, and how to interpret results.  
 
 I now feel confident not just in writing window functions, but in **choosing the right tool for the right question**.
+
+---
+
+## 📝 Integrity Statement  
+
+I, **Mugenga Divin**, hereby declare that this project is my own original work carried out for academic purposes.  
+All external sources (documentation, tutorials, articles, and videos) have been properly acknowledged in the references section.  
+This work has not been copied, shared, or submitted elsewhere, and I take full responsibility for its authenticity.  
