@@ -88,7 +88,7 @@ I built sample data for several months and several customers and products so the
   **Interpretation:** LAG let me directly compare each month with the one before it. I could see clear rises and falls, and the percentages made it obvious when a product suddenly dipped.  
 
 - [LEAD - Next-Month Growth](./sql/LEAD.sql) 📊 [View Results](./screenshots/LEAD.png)  
-  **Interpretation:** With LEAD, I could look “forward” instead of back. It made me think about forecasting — I could see whether the current month’s performance was leading into growth or decline.  
+  **Interpretation:** With LEAD, I could look “forward” instead of back. It made me think about forecasting, I could see whether the current month’s performance was leading into growth or decline.  
 
 ---
 
@@ -97,7 +97,7 @@ I built sample data for several months and several customers and products so the
   **Interpretation:** Dividing customers into quartiles showed me that only a few high spenders made up most of the revenue.
 
 - [RANKING - Top Customer Analysis](./sql/RANKING.sql) 📊 [View Results](./screenshots/RANKING.png)  
-  **Interpretation:** Ranking customers was eye opening because it wasn’t just about who was first — I saw ties, gaps, and how percent rank placed customers in context.  
+  **Interpretation:** Ranking customers was eye opening because it wasn’t just about who was first. I saw ties, gaps, and how percent rank placed customers in context.  
 
 ---
 
@@ -112,7 +112,7 @@ I built sample data for several months and several customers and products so the
 - [Insert Sample Data](./sql/insertions%20in%20customers.sql) 📊 [Customers Data](./screenshots/insertions%20in%20customers.png) | [Products Data](./screenshots/insertions%20in%20products.png) | [Transactions Part 1](./screenshots/insertions%20in%20transactions_1.png) | [Transactions Part 2](./screenshots/insertions%20in%20transactions_2.png) | [Transactions Part 3](./screenshots/insertions%20in%20transactions_3.png)  
 
 **Interpretation:**  
-Setting up the tables and inserting sample data gave me a realistic foundation to test the window functions. By spreading transactions across different customers, products, and months, I could clearly see patterns like seasonal fluctuations and differences between heavy and light spenders. The multiple transaction screenshots also reminded me that real-world data is never “clean” — it often comes in parts, and analysis has to account for that.  
+Setting up the tables and inserting sample data gave me a realistic foundation to test the window functions. By spreading transactions across different customers, products, and months, I could clearly see patterns like seasonal fluctuations and differences between heavy and light spenders. The multiple transaction screenshots also reminded me that real-world data is never “clean” it often comes in parts, and analysis has to account for that.  
 
 ---
 
@@ -120,7 +120,7 @@ Setting up the tables and inserting sample data gave me a realistic foundation t
 
 - The **ranking** scripts showed that a small number of customers contribute a large share of the revenue.  
 - Aggregate queries taught me how different window frames (`ROWS` vs `RANGE`) really change the story when data is irregular.  
-- **Navigation functions** like LAG and LEAD gave me practical ways to measure growth and decline — I actually felt like I was doing real business analysis here.  
+- **Navigation functions** like LAG and LEAD gave me practical ways to measure growth and decline, I actually felt like I was doing real business analysis here.  
 - **Distribution functions** made me see customer revenue in layers: the top spenders, the middle group, and the small buyers.  
 
 ---
@@ -138,7 +138,7 @@ Setting up the tables and inserting sample data gave me a realistic foundation t
 ## ⚠️ Lessons Learned / Challenges
 
 - Understanding `RANGE` with dates was tough at first, but I learned to transform months into numeric values.  
-- Handling months with no sales was crucial — otherwise moving averages were misleading.  
+- Handling months with no sales was crucial, otherwise moving averages were misleading.  
 - CASE expressions and window frames sometimes threw syntax errors, but I got more confident fixing them.  
 - Recursive CTEs were initially confusing, especially for generating continuous date ranges, but I learned how they can fill in missing months and make window functions more accurate.  
 
